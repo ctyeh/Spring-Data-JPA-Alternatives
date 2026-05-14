@@ -17,7 +17,7 @@
 		<junit.version>4.8.2</junit.version>
 		<c3p0.version>0.9.1.2</c3p0.version>
 		<mysql.connector.version>5.1.16</mysql.connector.version>
-		<hibernate.version>4.2.0.Final</hibernate.version>
+		<hibernate.version>6.2.0.Final</hibernate.version>
 		<hibernate.em.version>4.1.0.Final</hibernate.em.version> <!--3.6.10.Final, 3.5.6-Final -->
 		<hibernate.jpa-api.version>1.0.1.Final</hibernate.jpa-api.version>
 		<slf4j.version>1.6.1</slf4j.version>
