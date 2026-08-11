@@ -11,7 +11,7 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-		<spring.version>3.1.1.RELEASE</spring.version>
+		<spring.version>6.1.21</spring.version>
 		<spring.data.jpa.version>1.0.3.RELEASE</spring.data.jpa.version>
 		<jpa.version>2.0.0</jpa.version>
 		<junit.version>4.8.2</junit.version>
