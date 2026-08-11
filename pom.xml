@@ -21,7 +21,7 @@
 		<hibernate.em.version>4.1.0.Final</hibernate.em.version> <!--3.6.10.Final, 3.5.6-Final -->
 		<hibernate.jpa-api.version>1.0.1.Final</hibernate.jpa-api.version>
 		<slf4j.version>1.6.1</slf4j.version>
-		<logback.version>0.9.29</logback.version>
+		<logback.version>1.5.25</logback.version>
 		<aspectj.version>1.6.8</aspectj.version>
 		<cglib.version>2.1</cglib.version>
 		<org.codehaus.jackson.version>1.8.4</org.codehaus.jackson.version>
